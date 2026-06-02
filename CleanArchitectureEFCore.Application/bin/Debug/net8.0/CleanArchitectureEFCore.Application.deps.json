@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CleanArchitectureEFCore.Application/1.0.0": {
+        "dependencies": {
+          "CleanArchitectureEFCore.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CleanArchitectureEFCore.Application.dll": {}
+        }
+      },
+      "CleanArchitectureEFCore.Domain/1.0.0": {
+        "runtime": {
+          "CleanArchitectureEFCore.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CleanArchitectureEFCore.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CleanArchitectureEFCore.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,16 @@
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\bin\Debug\net8.0\CleanArchitectureEFCore.Application.deps.json
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\bin\Debug\net8.0\CleanArchitectureEFCore.Application.dll
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\bin\Debug\net8.0\CleanArchitectureEFCore.Application.pdb
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\bin\Debug\net8.0\CleanArchitectureEFCore.Domain.dll
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\bin\Debug\net8.0\CleanArchitectureEFCore.Domain.pdb
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\obj\Debug\net8.0\CleanArchitectureEFCore.Application.csproj.AssemblyReference.cache
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\obj\Debug\net8.0\CleanArchitectureEFCore.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\obj\Debug\net8.0\CleanArchitectureEFCore.Application.AssemblyInfoInputs.cache
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\obj\Debug\net8.0\CleanArchitectureEFCore.Application.AssemblyInfo.cs
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\obj\Debug\net8.0\CleanArchitectureEFCore.Application.csproj.CoreCompileInputs.cache
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\obj\Debug\net8.0\CleanArchitectureEFCore.Application.sourcelink.json
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\obj\Debug\net8.0\CleanArc.691F32CB.Up2Date
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\obj\Debug\net8.0\CleanArchitectureEFCore.Application.dll
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\obj\Debug\net8.0\refint\CleanArchitectureEFCore.Application.dll
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\obj\Debug\net8.0\CleanArchitectureEFCore.Application.pdb
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Application\obj\Debug\net8.0\ref\CleanArchitectureEFCore.Application.dll

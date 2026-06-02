@@ -1,0 +1,12 @@
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\bin\Debug\net8.0\CleanArchitectureEFCore.Domain.deps.json
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\bin\Debug\net8.0\CleanArchitectureEFCore.Domain.dll
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\bin\Debug\net8.0\CleanArchitectureEFCore.Domain.pdb
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\obj\Debug\net8.0\CleanArchitectureEFCore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\obj\Debug\net8.0\CleanArchitectureEFCore.Domain.AssemblyInfoInputs.cache
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\obj\Debug\net8.0\CleanArchitectureEFCore.Domain.AssemblyInfo.cs
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\obj\Debug\net8.0\CleanArchitectureEFCore.Domain.csproj.CoreCompileInputs.cache
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\obj\Debug\net8.0\CleanArchitectureEFCore.Domain.sourcelink.json
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\obj\Debug\net8.0\CleanArchitectureEFCore.Domain.dll
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\obj\Debug\net8.0\refint\CleanArchitectureEFCore.Domain.dll
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\obj\Debug\net8.0\CleanArchitectureEFCore.Domain.pdb
+D:\Git hub\.NET Entity\ProjectCSharp-Entity\CleanArchitectureEFCore.Domain\obj\Debug\net8.0\ref\CleanArchitectureEFCore.Domain.dll

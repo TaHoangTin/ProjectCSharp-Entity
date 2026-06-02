@@ -1,0 +1,6 @@
+@CleanArchitectureEFCore.API_HostAddress = http://localhost:5001
+
+GET {{CleanArchitectureEFCore.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
